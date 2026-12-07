@@ -213,19 +213,19 @@
           "nombre": "Vinos por Copa",
           "items": [
             {
-              "nombre": "Hemisferio Sur",
-              "descripcion": "Sauvignon Blanc",
-              "precio": "1.35"
-            },
-            {
               "nombre": "Frontera Chardonnay",
-              "descripcion": "Chile",
-              "precio": "1.70"
+              "descripcion": "vino blanco · Chile",
+              "precio": "2.20"
             },
             {
-              "nombre": "Frontera Cabernet Sauvignon",
-              "descripcion": "Carmenere, Merlot, Chile",
-              "precio": "1.70"
+              "nombre": "Trapiche Alaris Malbec",
+              "descripcion": "vino tinto · Argentina",
+              "precio": "2.60"
+            },
+            {
+              "nombre": "La Baronne Demi Sec Rosé",
+              "descripcion": "cava rosado semiseco · España",
+              "precio": "1.85"
             }
           ]
         }
@@ -243,7 +243,7 @@
             {
               "nombre": "Papas Fritas de la Sacristía",
               "descripcion": "",
-              "precio": "2.45"
+              "precio": "2.95"
             },
             {
               "nombre": "Picadera Clásica",
@@ -607,6 +607,11 @@
               "precio": "1.90"
             },
             {
+              "nombre": "Bizcocho de leche tostada",
+              "descripcion": "bizcocho esponjoso bañado en leche tostada y caramelo",
+              "precio": "1.90"
+            },
+            {
               "nombre": "Flan del Cardenal",
               "descripcion": "flan de huevo clásico con caramelo dorado",
               "precio": "1.90"
@@ -951,7 +956,9 @@
     ],
     "logo_portada": "logo-halloween.png",
     "tasa_cup": 855,
-    "nota_precios": "Los precios en USD son referenciales. La casa cobra en CUP, en efectivo o por transferencia."
+    "nota_precios": "Los precios en USD son referenciales. La casa cobra en CUP, en efectivo o por transferencia.",
+    "portada_imagen": "portada-navidad.png",
+    "tema": "navidad"
   },
-  "actualizado": "2026-10-30"
+  "actualizado": "2026-11-25"
 }
